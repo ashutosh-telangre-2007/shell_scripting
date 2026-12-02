@@ -1,0 +1,25 @@
+ DATE  
+Wed Dec  2 10:51:11 AM UTC 2026
+
+ HOST NAME 
+Ubuntu
+
+UPTIME 
+ 10:51:11 up 13 min,  1 user,  load average: 0.08, 0.47, 0.53
+
+ Memory usage
+               total        used        free      shared  buff/cache   available
+Mem:         4716624     2033240      351872      104960     2677240     2683384
+Swap:              0           0           0
+
+ DISK USAGE
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           922M  2.2M  920M   1% /run
+/dev/sda2        25G   11G   13G  47% /
+tmpfs           2.3G     0  2.3G   0% /dev/shm
+tmpfs           2.3G  2.5M  2.3G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           461M   96K  461M   1% /run/user/1000
+/dev/sr0        6.1G  6.1G     0 100% /run/media/vboxuser/Ubuntu 26.04.1 LTS amd64
+mega:            20G  200K   20G   1% /home/vboxuser/MegaCloud
